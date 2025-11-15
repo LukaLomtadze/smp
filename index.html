@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/progresbar.css" />
+    <link rel="stylesheet" href="./css/temp.css" />
+    <link rel="stylesheet" href="./css/finanace.css" />
+    <link rel="stylesheet" href="./css/person.css" />
+    <link rel="stylesheet" href="./css/present.css" />
+    <link rel="stylesheet" href="./css/carDetails.css" />
+    <link rel="stylesheet" href="./css/speedometer.css" />
+    <link rel="stylesheet" href="./css/gas.css" />
+    <link rel="stylesheet" href="./css/iconsdetails.css"/>
+    <link rel="stylesheet" href="./css/gverditIconebi.css" />
+</head>
+<body>
+    <img src="./icons:images/image copy.png" class="oddyNoBack" />
+
+    <div class="wanted">
+        <img src="./icons:images/UnfilledWanted.png" class="wantedPicFilled" id="img1"/>
+        <img src="./icons:images/UnfilledWanted.png" class="wantedPicFilled" id="img2"/>
+        <img src="./icons:images/UnfilledWanted.png" class="wantedPicFilled" id="img3"/>
+        <img src="./icons:images/UnfilledWanted.png" class="wantedPicFilled" id="img4"/>
+        <img src="./icons:images/UnfilledWanted.png" class="wantedPicFilled" id="img5"/>
+    </div>
+
+      <div class="status-bars">
+        <div class="circle health" style="--percent: 85">
+          <img src="./icons:images/heartIcon.png" class="icon" alt="Health" />
+          <span class="healthsp" id="sp1">0</span>
+        </div>
+        <div class="circle hunger" style="--percent: 70">
+          <img src="./icons:images/forkIcon.png" class="icon" alt="Hunger" />
+          <span class="hungersp" id="sp2">0</span>
+        </div>
+        <div class="circle shield" style="--percent: 90">
+          <img src="./icons:images/ShieldIcon.png" class="icon" alt="Shield" />
+          <span class="shieldsp" id="sp3">0</span>
+        </div>
+
+        <div class="fist">
+            <img class="icon fistIcon" alt="fist" src="./icons:images/FistIcon.png" />
+        </div>
+      </div>
+
+      <div class="finance">
+        <div class="moneyOnHand ing">
+            <img class="money handMoney" src="./icons:images/DollarIcon.png" />
+            <span id="mnsp1">0</span>
+        </div>
+        <div class="moneyInBank ing">
+            <img class="money" src="./icons:images/download.png" />
+            <span id="mnsp2">0</span>
+        </div>
+      </div>
+
+      <div class="parent">
+        <div class="IDTAG">
+          <span>ID</span>
+          <span class="spanID">99999</span>
+        </div>
+        <div class="plIcon"></div>
+          <img src="./icons:images/person2.png" class="personIcon" />
+          <span>300</span>
+        </div>
+      </div>
+
+      <div class="present">
+        <div class="parentEl">
+          <img class="presentIcn" src="./icons:images/present2.png">
+          <span class="firstSpan">05:00:00</span>
+        </div>
+        <span class="secondSpan">მიიღებთ 2 coin-ს</span>
+      </div>
+
+
+      <div class="carDetails">
+        <div class="carDmg">
+          <div class="spansCar">
+            <span class="percent">100</span>
+            <span class="symbol">%</span>
+          </div>
+          <div class="arc"></div>
+          <div class="matorii">
+            <img src="./icons:images/matori.png" class="matoriImg" />
+          </div>
+        </div> 
+        
+        <div class="speedometer">
+          <div class="arc-bg"></div>
+          <div class="arcc"></div>
+          <div class="speed-display">0 კმ/სთ</div>
+        </div>
+        
+        
+
+        <div class="gas">
+          <div class="gas-arc-limit"></div>
+          <div class="gas-arc"></div>
+        </div>
+
+        
+      </div>
+
+      <div class="timeteller">
+        <div class="clock">
+          <img src="./icons:images/clock.png" class="clockIcon" />
+          <div class="time"></div>
+        </div>
+        <div class="date"></div>
+      </div>
+
+
+      <div class="tellMeIcons">
+        <div class="midIcos">
+          <div class="top">
+            <div>
+              <img src="./icons:images/yviteliragaca.png" class="yviteliragaca" />
+            </div>
+            <div>
+              <img src="./icons:images/karebi.png" class="karebi" />
+            </div>
+            
+          </div>
+          <div class="bottom">
+            <div class="x">2</div>
+            <div class="l">L</div>
+          </div>
+        </div>
+      </div>
+      <img class="benzini" src="./icons:images/benzinki.png">
+
+      <div class="marjvenaIconebi">
+        <div class="chat asd">
+          <img class="chatImg" src="./icons:images/chati.png" >
+          <span>T</span>
+        </div>
+        <div class="racia asd">
+          <img src="./icons:images/racia.png" />
+          <span>O</span>
+        </div>
+        <div class="micros asd">
+          <img src="./icons:images/mutedmicro.png" class="micro" />
+          <span>Z</span>
+        </div>
+        <div class="invetory asd">
+          <img data-state="muted" src="./icons:images/inventory.png" />
+          <span>I</span>
+        </div>
+      </div>
+
+    <script src="script.js"></script>
+    <script src="date.js"></script>
+    <script src="icons.js"></script>
+    <script src="speedometerlogic.js"></script>
+    <script src="toggleMicro.js"></script>
+</body>
+</html>

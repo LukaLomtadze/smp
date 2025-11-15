@@ -1,0 +1,23 @@
+.parent{
+    font-family: sans-serif;
+    color: white;
+    position: absolute;
+    right: 1.5%;
+    top: 10%;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    gap: 5px;
+}
+
+.personIcon{
+    width: 15px;
+    height: 15px;
+}
+
+.plIcon{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: start;
+}

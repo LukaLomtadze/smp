@@ -1,0 +1,43 @@
+.gas {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    bottom: 11%;
+    right: 3.5%;
+}
+
+.gas-arc-limit {
+    position: absolute;
+    inset: 0;
+    width: 200px;
+    height: 220px;
+    border-radius: 50%;
+
+    background: conic-gradient(
+        from 30deg,
+        rgb(187, 255, 0) 0deg 120deg,
+        transparent 120deg 360deg
+    );
+
+    mask: radial-gradient(farthest-side, transparent 91%, black 92%);
+    -webkit-mask: radial-gradient(farthest-side, transparent 92%, black 93%);
+}
+
+.gas-arc {
+    position: absolute;
+    inset: 0;
+    width: 200px;
+    height: 220px;
+    border-radius: 50%;
+  
+    background: conic-gradient(
+        from 30deg,
+        rgb(98, 98, 98) 0deg var(--gas-fill, 120deg),
+        transparent var(--gas-fill, 120deg) 360deg
+    );
+  
+    mask: radial-gradient(farthest-side, transparent 91%, black 92%);
+    -webkit-mask: radial-gradient(farthest-side, transparent 92%, black 93%);
+  
+    transition: --gas-fill 0.3s linear;
+}

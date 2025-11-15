@@ -1,0 +1,83 @@
+ .status-bars {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 5px 15px;
+    position: absolute;
+    right: 1%;
+    border-radius: 25px;
+    top: 19%;
+    background-color: #212121;
+  }
+  
+  /* progres bar is rac trialebs */
+  .circle {
+    --percent: 50;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    gap: 0;
+    background: conic-gradient(
+      var(--fill-color) calc(var(--percent) * 3.6deg),
+      #333 calc(var(--percent) * 3.6deg)
+    );
+    transition: all 0.3s ease;
+  }
+
+  .circle span{
+    color: white;
+    z-index: 999;
+    font-size: 10px;
+  }
+  
+  /* shida xvreli no-background */
+  .circle::before {
+    content: "";
+    position: absolute;
+    width: 90%;
+    height: 90%;
+    background: #333;
+    border-radius: 50%;
+    z-index: 1;
+  }
+  
+  /* shida iconi */
+  .icon {
+    width: 20px;
+    height: 20px;
+    z-index: 2;
+    cursor: pointer;
+  }
+
+  .circle .hungersp{
+    color: #ebc144;
+  }
+  .circle .shieldsp{
+    color: rgb(147, 146, 146);
+  }
+  .circle .healthsp{
+    color: red;
+  }
+  /* tito iconis feris mixedvit */
+  .health {
+    --fill-color: #c40010; /* red */
+  }
+  .hunger {
+    --fill-color: #eb8944; /* yellow/orange */
+  }
+
+  .shield {
+    --fill-color: #b0b0b0; /* gray */
+  }
+  
+
+  .fistIcon{
+    width: 50px;
+    height: 50px;
+  }

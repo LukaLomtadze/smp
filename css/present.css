@@ -1,0 +1,61 @@
+.presentIcn{
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    
+}
+
+.present{
+    color: gold;
+    position: absolute;
+    right: 1%;
+    top: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-items: center;
+    justify-content: center;
+    font-family: sans-serif;
+    border-radius: 12px;
+    padding-inline: 10px;
+    border: 1px solid wheat;
+
+    animation: shadowPulse 10.6s ease-in-out infinite;
+}
+
+.parentEl{
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+}
+
+.parentEl img{
+    animation: smoothShake 10.6s ease-in-out infinite;
+}
+
+.present .firstSpan{
+    color: white;
+}
+
+@keyframes smoothShake {
+    0%   { transform: rotate(0deg); }
+    2%   { transform: rotate(9deg); }
+    4%   { transform: rotate(-9deg); }
+    6%   { transform: rotate(9deg); }
+    8%   { transform: rotate(-9deg); }
+    14%   { transform: rotate(0deg); }
+
+    100% { transform: rotate(0deg); }
+}
+
+@keyframes shadowPulse {
+    0%   { box-shadow: 2px 2px 30px wheat; }
+    2%   { box-shadow: 2px 2px 40px gold; }
+    4%   { box-shadow: 2px 2px 25px gold; }
+    6%   { box-shadow: 2px 2px 40px gold; }
+    8%   { box-shadow: 2px 2px 25px gold; }
+    14%  { box-shadow: 2px 2px 30px wheat; }
+    20%  { box-shadow: none;}
+    /* rest period */
+    100% { box-shadow:none; }
+}

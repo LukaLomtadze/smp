@@ -1,0 +1,87 @@
+.carDetails{
+    color: rgb(97, 93, 93);
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif, italic;
+}
+
+.speedometer{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    justify-content: center;
+}
+
+.matori{
+    width: 30px;
+    height: 30px;
+}
+
+
+  
+  .carDmg {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-family: sans-serif;
+  }
+  
+  .percent {
+    font-size: 28px;
+    font-weight: bold;
+  }
+  
+  .symbol {
+    font-size: 16px;
+    margin-left: 3px;
+  }
+  
+  .arc {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: conic-gradient(
+      from 210deg,
+      white 0deg var(--fill, 120deg),
+      transparent var(--fill, 120deg) 360deg
+    );
+    mask: radial-gradient(farthest-side, transparent 90%, black 90%);
+    -webkit-mask: radial-gradient(farthest-side, transparent 90%, black 91%);
+    width: 180px;
+    height: 200px;
+  }
+  
+  .carDmg {
+    position: absolute;
+    transform: translateX(-50%);
+    right: -0.5%;
+    bottom: 10%;
+  }
+
+  .carDmg .spansCar{
+    position: absolute;
+    right: 64%;
+    top: 0%;
+    font-size: 15px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    transform: rotate(-35deg);
+  }
+
+  .carDmg span{
+    font-size: 10px;
+  }
+
+  .matorii{
+    position: absolute;
+    bottom: -5%;
+    left: 20%;
+  }
+
+  .matoriImg{
+    width: 30px;
+    height: 30px;
+  } 
